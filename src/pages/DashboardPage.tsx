@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import type { Book } from '../books'
-import { AppHeader } from '../components/AppHeader'
 import { BookList } from '../components/BookList'
 import { DashboardStats } from '../components/DashboardStats'
 import { fetchBooksMock } from '../mocks/booksMock'
@@ -33,8 +32,6 @@ export function DashboardPage() {
   const readingBooks = books.filter((book) => book.status === 'Читаю')
 
   return (
-    <div className="app-shell">
-      <AppHeader />
       <main className="dashboard-main">
         <section className="welcome-section">
           <div className="welcome-copy">
@@ -87,7 +84,5 @@ export function DashboardPage() {
           </>
         )}
       </main>
-      <footer className="app-footer"><span>Книжная полка</span><span>Ваши истории — в одном месте.</span></footer>
-    </div>
   )
 }
