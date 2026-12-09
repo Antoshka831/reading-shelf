@@ -18,3 +18,12 @@ npm run dev
 Проект использует React, TypeScript, Vite и React Router. В стартовой версии работают обзор `/`, каталог `/books` и карточка `/books/:bookId`. Для проверки поиска введите `Дюна`, затем `xyz123`, чтобы увидеть сообщение об отсутствии совпадений. Для проверки отсутствующей записи откройте `/books/unknown`.
 
 [Спецификация проекта](docs/project-spec.md)
+
+[Отчёт по лабораторной работе № 1 — Markdown](docs/report-lab-01.md)  
+[Отчёт по лабораторной работе № 1 — Word](docs/report-lab-01.docx)
+
+[Отчёт по лабораторной работе № 2 — Markdown](docs/lab-02-report.md)
+
+## Git
+
+Первый коммит: `07ca28f` — `feat: design reading shelf project`.
