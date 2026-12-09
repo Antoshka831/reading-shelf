@@ -24,6 +24,8 @@ npm run dev
 
 [Отчёт по лабораторной работе № 2 — Markdown](docs/lab-02-report.md)
 
+[Отчёт по лабораторной работе № 2 — Word](docs/lab-02-report.docx)
+
 ## Git
 
 Первый коммит: `07ca28f` — `feat: design reading shelf project`.
