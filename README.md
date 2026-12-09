@@ -26,6 +26,7 @@ npm run dev
 
 [Отчёт по лабораторной работе № 2 — Word](docs/lab-02-report.docx)
 
+[Отчёт по лабораторной работе № 3 — PDF](docs/lab-03-report.pdf)  
 [Отчёт по лабораторной работе № 3 — Markdown](docs/lab-03-report.md)  
 [Скриншот главной страницы после загрузки данных](docs/lab-03-dashboard.jpg)  
 [Скриншот страницы статистики](docs/lab-03-statistics.jpg)
