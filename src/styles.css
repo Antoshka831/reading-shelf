@@ -34,21 +34,21 @@ a:focus-visible, input:focus-visible { outline: 3px solid #bc805d; outline-offse
 
 .dashboard-main { width: min(1120px, calc(100% - 56px)); margin: auto; padding: 57px 0 75px; }
 .welcome-section { display: grid; grid-template-columns: 1fr 340px; gap: 55px; align-items: center; min-height: 260px; padding: 37px 53px; overflow: hidden; border: 1px solid #eceee8; border-radius: 16px; background: linear-gradient(112deg, #f0f3eb 0%, #f2f3ec 62%, #eeefe7 100%); }
-.eyebrow { margin: 0 0 11px; color: #758572; font-size: 10px; font-weight: 700; letter-spacing: 1.8px; }
+.eyebrow { margin: 0 0 11px; color: #52674f; font-size: 10px; font-weight: 700; letter-spacing: 1.8px; }
 .welcome-copy h1 { margin: 0; font-family: var(--serif); font-size: clamp(36px, 4.4vw, 51px); font-weight: 600; line-height: 1.16; letter-spacing: -.8px; }
-.welcome-description { max-width: 420px; margin: 15px 0 20px; color: #6c776e; font-size: 13px; line-height: 1.8; }
+.welcome-description { max-width: 420px; margin: 15px 0 20px; color: #59675c; font-size: 13px; line-height: 1.8; }
 .primary-button { display: inline-flex; gap: 20px; align-items: center; padding: 12px 17px; border-radius: 7px; background: #386249; color: #fff; font-size: 12px; font-weight: 600; transition: background .18s ease, transform .18s ease; }
 .primary-button:hover { background: #284d38; transform: translateY(-1px); }
 .quote-card { position: relative; min-height: 154px; padding: 28px 26px; overflow: hidden; border: 1px solid #e2e7dc; border-radius: 11px; background: rgb(255 255 255 / 62%); }
 .quote-mark { display: block; height: 27px; color: #a3b59e; font-family: var(--serif); font-size: 45px; line-height: 1; }
 .quote-card > p { position: relative; z-index: 1; max-width: 248px; margin: 6px 0 13px; font-family: var(--serif); font-size: 15px; font-weight: 500; line-height: 1.55; }
-.quote-author { color: #879085; font-size: 10px; }
+.quote-author { color: #626d63; font-size: 10px; }
 .quote-decoration { position: absolute; right: -8px; bottom: -27px; color: #e6ece0; font-size: 100px; line-height: 1; }
 
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin: 44px 0 18px; }
 .section-heading .eyebrow { margin-bottom: 5px; }
 .section-heading h2 { margin: 0; font-family: var(--serif); font-size: 25px; font-weight: 600; letter-spacing: -.3px; }
-.collection-label { padding: 6px 11px; border: 1px solid var(--line); border-radius: 30px; color: #747d75; background: white; font-size: 11px; }
+.collection-label { padding: 6px 11px; border: 1px solid var(--line); border-radius: 30px; color: #5d675f; background: white; font-size: 11px; }
 .stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 15px; }
 .stat-card { position: relative; min-height: 127px; padding: 19px 19px 15px; border: 1px solid var(--line); border-radius: 11px; background: white; }
 .stat-icon { display: grid; width: 29px; height: 29px; place-items: center; border-radius: 9px; font-size: 15px; }
@@ -56,7 +56,7 @@ a:focus-visible, input:focus-visible { outline: 3px solid #bc805d; outline-offse
 .stat-icon.clay { color: #a26a50; background: #f9efe7; }
 .stat-icon.blue { color: #59798a; background: #eaf2f5; }
 .stat-icon.gold { color: #9b8146; background: #f6f1e4; }
-.stat-label { margin: 11px 0 2px; color: #7b847c; font-size: 11px; }
+.stat-label { margin: 11px 0 2px; color: #626b63; font-size: 11px; }
 .stat-number { margin: 0; font-family: var(--serif); font-size: 25px; font-weight: 600; line-height: 1.15; }
 .reading-section { margin-top: 39px; }
 .reading-heading { margin: 0 0 17px; }
@@ -70,8 +70,8 @@ a:focus-visible, input:focus-visible { outline: 3px solid #bc805d; outline-offse
 .favorite-mark { color: #c39a53; font-size: 14px; }
 .book-card h3 { margin: 15px 0 4px; font-family: var(--serif); font-size: 17px; font-weight: 600; line-height: 1.35; }
 .book-card h3 a:hover { color: #507159; }
-.book-author { min-height: 18px; margin: 0; color: #808780; font-size: 11px; }
-.book-card-bottom { margin-top: 15px; padding-top: 11px; border-top: 1px solid #eff0ec; color: #838a83; font-size: 10px; }
+.book-author { min-height: 18px; margin: 0; color: #626b63; font-size: 11px; }
+.book-card-bottom { margin-top: 15px; padding-top: 11px; border-top: 1px solid #eff0ec; color: #626b63; font-size: 10px; }
 .reading-status { display: inline-flex; align-items: center; gap: 6px; color: #5e7a60; }
 .status-dot { width: 6px; height: 6px; border-radius: 50%; background: #78a078; }
 .empty-state { margin: 0; padding: 25px; border: 1px dashed #dce3d8; border-radius: 10px; color: var(--muted); background: white; text-align: center; font-size: 13px; }
